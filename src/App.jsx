@@ -103,7 +103,19 @@ function Events() {
               <p>{e.text}</p>
               {e.poster && (
                 <div style={{ marginTop: '16px', maxWidth: '500px' }}>
-                  <img src={e.poster} alt={`${e.title} poster`} style={{ width: '100%', borderRadius: '8px', border: '1px solid var(--line)', boxShadow: '0 4px 12px rgba(0,0,0,0.1)' }} />
+                  <img
+                    src={e.poster}
+                    alt={`${e.title} poster`}
+                    loading="lazy"
+                    style={{
+                      width: '100%',
+                      height: 'auto',
+                      display: 'block',
+                      borderRadius: '8px',
+                      border: '1px solid var(--line)',
+                      boxShadow: '0 4px 12px rgba(0,0,0,0.1)'
+                    }}
+                  />
                 </div>
               )}
             </div>
