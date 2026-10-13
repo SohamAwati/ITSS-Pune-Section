@@ -101,21 +101,46 @@ function Events() {
             <div>
               <h3>{e.title}</h3>
               <p>{e.text}</p>
+              {e.link && (
+                <div className="event-action">
+                  <a
+                    href={e.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="event-btn"
+                  >
+                    <span>{e.linkLabel || 'PCCoE IGC'}</span>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                      <polyline points="15 3 21 3 21 9" />
+                      <line x1="10" y1="14" x2="21" y2="3" />
+                    </svg>
+                  </a>
+                </div>
+              )}
               {e.poster && (
-                <div style={{ marginTop: '16px', maxWidth: '500px' }}>
-                  <img
-                    src={e.poster}
-                    alt={`${e.title} poster`}
-                    loading="lazy"
-                    style={{
-                      width: '100%',
-                      height: 'auto',
-                      display: 'block',
-                      borderRadius: '8px',
-                      border: '1px solid var(--line)',
-                      boxShadow: '0 4px 12px rgba(0,0,0,0.1)'
-                    }}
-                  />
+                <div className="event-poster-wrap">
+                  {e.link ? (
+                    <a
+                      href={e.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="event-poster-link"
+                      title={`${e.linkLabel || e.title} (Opens in new tab)`}
+                    >
+                      <img
+                        src={e.poster}
+                        alt={`${e.title} poster`}
+                        loading="lazy"
+                      />
+                    </a>
+                  ) : (
+                    <img
+                      src={e.poster}
+                      alt={`${e.title} poster`}
+                      loading="lazy"
+                    />
+                  )}
                 </div>
               )}
             </div>

@@ -22,6 +22,13 @@ export const members = [
   { name: 'Dipali Patil', designation: 'Member' },
 ]
 export const events = [
-  { date: '22 JAN 2027', title: 'Indradhanu International Grand Challenge', text: 'Co-organized by IEEE ITSS Pune Chapter', poster: '/indradhanu-event.jpg' },
+  {
+    date: '22 JAN 2027',
+    title: 'Indradhanu International Grand Challenge',
+    text: 'Co-organized by IEEE ITSS Pune Chapter',
+    poster: '/indradhanu-event.jpg',
+    link: 'https://share.google/t19r836CuFtQHKeEk',
+    linkLabel: 'PCCoE IGC'
+  },
 ]
 export const contact = { email: 'rosh513@gmail.com', location: 'Pune, Maharashtra, India' }
