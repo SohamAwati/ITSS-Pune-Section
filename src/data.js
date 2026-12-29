@@ -23,6 +23,12 @@ export const members = [
 ]
 export const events = [
   {
+    date: '29 DEC 2026',
+    title: 'Smart Mobility Innovation Challenge 2026',
+    text: 'AI, IoT and Sustainable Solutions for the Future of Mobility · Army Institute of Technology · Supported by IEEE ITSS (USD 450 funding support received) · Organized by EV Club, IEEE ITSS Pune Chapter & IEEE AIT Student Branch',
+    poster: '/smart-mobility-innovation-challenge-2026.jpg',
+  },
+  {
     date: '22 JAN 2027',
     title: 'Indradhanu International Grand Challenge',
     text: 'Co-organized by IEEE ITSS Pune Chapter',
